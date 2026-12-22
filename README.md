@@ -17,12 +17,12 @@ Na página de [Releases](../../releases), baixe `InstalarComparador-<versão>.ex
 Confira se o arquivo chegou inteiro, no PowerShell, na pasta onde ele foi salvo:
 
 ```powershell
-(Get-FileHash .\InstalarComparador-1.0.0.exe).Hash
+(Get-FileHash .\InstalarComparador-1.1.1.exe).Hash
 ```
 
 O resultado tem que ser igual ao SHA256 publicado no release.
 
-> **Versão de teste.** A 1.0.0 ainda não tem assinatura digital: o Windows mostra "Editor desconhecido"
+> **Versão de teste.** A 1.1.1 ainda não tem assinatura digital: o Windows mostra "Editor desconhecido"
 > (SmartScreen: "Mais informações" e depois "Executar mesmo assim"). Use em ambiente de teste até a
 > versão final.
 
