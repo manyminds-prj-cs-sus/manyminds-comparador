@@ -22,9 +22,8 @@ Confira se o arquivo chegou inteiro, no PowerShell, na pasta onde ele foi salvo:
 
 O resultado tem que ser igual ao SHA256 publicado no release.
 
-> **Versão de teste.** A 1.1.2 ainda não tem assinatura digital: o Windows mostra "Editor desconhecido"
-> (SmartScreen: "Mais informações" e depois "Executar mesmo assim"). Use em ambiente de teste até a
-> versão final.
+> **Editor desconhecido.** O instalador não tem assinatura digital, por isso o Windows mostra esse aviso
+> (SmartScreen: "Mais informações" e depois "Executar mesmo assim"). Confira o SHA256 antes de executar.
 
 ## Requisitos
 
